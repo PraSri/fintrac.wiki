@@ -72,6 +72,10 @@ Login user
 
 Lets just build an API for CRUD expenses in 0.0.2
 
-0.0.3 - Show category, select category,  add category
+0.0.3 - Add support for per user
+***
+
+
+
 
 0.0.4 - FE ?? Decide tech?? React ??
