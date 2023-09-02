@@ -1,0 +1,7 @@
+CREATE TABLE expense(
+    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    type VARCHAR(50),
+    amount DOUBLE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP
+)
